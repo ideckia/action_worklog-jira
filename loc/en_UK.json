@@ -1,0 +1,54 @@
+[
+	{
+		"id": "action_description",
+		"text": "Add worklogs to Jira from ideckia's worklog format"
+	},
+	{
+		"id": "prop_url",
+		"text": "Base URL of Jira instance"
+	},
+	{
+		"id": "prop_logs_directory",
+		"text": "What is the directory where the log files are stored?"
+	},
+	{
+		"id": "prop_user",
+		"text": "Jira username"
+	},
+	{
+		"id": "prop_token",
+		"text": "Jira token"
+	},
+	{
+		"id": "prop_notify_expiring_near",
+		"text": "Show a notification when the expiring date of the token is in less than a month"
+	},
+	{
+		"id": "prop_token_expiring_date",
+		"text": "Jira token expiring date (YYYY-MM-DD format). This field is mandatory if 'notifiy_expiring_is_near' is checked."
+	},
+	{
+		"id": "dialog_expiring_date_missing_title",
+		"text": "Expiring date missing"
+	},
+	{
+		"id": "dialog_expiring_date_missing_body",
+		"text": "The 'prop_token_expiring_date' is mandatory if you want to be notified when the expiring date is near."
+	},
+	{
+		"id": "dialog_update_token_title",
+		"text": "Update token"
+	},
+	{
+		"id": "dialog_update_token_body",
+		"text": "Token expiring date is near ({0}), go to https://id.atlassian.com/manage-profile/security/api-tokens to create a new token."
+	},
+	{
+		"id": "tasks_processed_title",
+		"text": "Tasks processed"
+	},
+	{
+		"id": "tasks_processed_body",
+		"text": "All tasks have been processed."
+	}
+]

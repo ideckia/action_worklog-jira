@@ -1,0 +1,54 @@
+[
+	{
+		"id": "action_description",
+		"text": "Ideckia worklogs formatuan dauden orduak Jiran sartzeko ekintza"
+	},
+	{
+		"id": "prop_url",
+		"text": "Jira-ren erro URLa"
+	},
+	{
+		"id": "prop_logs_directory",
+		"text": "Zein direktoriotan gordeko dituzu log fitxategiak?"
+	},
+	{
+		"id": "prop_user",
+		"text": "Jira erabiltzaile izena"
+	},
+	{
+		"id": "prop_token",
+		"text": "Jira tokena"
+	},
+	{
+		"id": "prop_notify_expiring_near",
+		"text": "Jakinarazpena erakutsi tokena iraungitzeko data hilabete bat baino txikiagoa denean."
+	},
+	{
+		"id": "prop_token_expiring_date",
+		"text": "Jira token iraungitze data (YYYY-MM-DD formatua). Eremu hau derrigorrezkoa da 'notify_expiring_is_near' eremua markatuta badago."
+	},
+	{
+		"id": "dialog_expiring_date_missing_title",
+		"text": "Iraungitze data faltan"
+	},
+	{
+		"id": "dialog_expiring_date_missing_body",
+		"text": "Iraungitzea hurbiltzen ari denean abistzea nahi baduzu, 'prop_token_expiring_date' eremua derrigorrezkoa da."
+	},
+	{
+		"id": "dialog_update_token_title",
+		"text": "Eguneratu tokena"
+	},
+	{
+		"id": "dialog_update_token_body",
+		"text": "Tokenaren iraungitzea hurbil dago ({0}), tokena berria sortzeko joan hona:https://id.atlassian.com/manage-profile/security/api-tokens"
+	},
+	{
+		"id": "tasks_processed_title",
+		"text": "Atazak prozesatuta"
+	},
+	{
+		"id": "tasks_processed_body",
+		"text": "Ataza guztiak prozesatu dira."
+	}
+]
